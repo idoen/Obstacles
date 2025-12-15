@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="1080dp"
+    android:height="1920dp"
+    android:viewportWidth="1080"
+    android:viewportHeight="1920">
+
+    <!-- Light road surface -->
+    <path
+        android:fillColor="#D9D9D9"
+        android:pathData="M0,0h1080v1920h-1080z" />
+
+    <!-- Left lane separator -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M360,40h12v80h-12z
+            M360,180h12v80h-12z
+            M360,320h12v80h-12z
+            M360,460h12v80h-12z
+            M360,600h12v80h-12z
+            M360,740h12v80h-12z
+            M360,880h12v80h-12z
+            M360,1020h12v80h-12z
+            M360,1160h12v80h-12z
+            M360,1300h12v80h-12z
+            M360,1440h12v80h-12z
+            M360,1580h12v80h-12z
+            M360,1720h12v80h-12z
+            M360,1860h12v80h-12z" />
+
+    <!-- Right lane separator -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M720,40h12v80h-12z
+            M720,180h12v80h-12z
+            M720,320h12v80h-12z
+            M720,460h12v80h-12z
+            M720,600h12v80h-12z
+            M720,740h12v80h-12z
+            M720,880h12v80h-12z
+            M720,1020h12v80h-12z
+            M720,1160h12v80h-12z
+            M720,1300h12v80h-12z
+            M720,1440h12v80h-12z
+            M720,1580h12v80h-12z
+            M720,1720h12v80h-12z
+            M720,1860h12v80h-12z" />
+</vector>

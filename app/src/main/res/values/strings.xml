@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">Obstacles</string>
+    <string name="toast_crash">אופס! פגעת במכשול.</string>
+    <string name="toast_restart">מחדש! שלושה חיים חדשים.</string>
+    <string name="content_description_life">חיי השחקן</string>
+    <string name="content_description_car">מכונית השחקן</string>
+    <string name="content_description_left">זוז שמאלה</string>
+    <string name="content_description_right">זוז ימינה</string>
+</resources>
